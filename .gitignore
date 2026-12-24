@@ -40,8 +40,6 @@ src-tauri/target/
 
 # internal docs — kept locally and in the private fragment-desktop repo,
 # never published to the public repo
-/CLAUDE.md
-/AGENTS.md
 /CHANGELOG.md
 /TO-CHECK.md
 /TODOS.md
